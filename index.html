@@ -2,18 +2,20 @@
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JS MV Prototype</title>
+  <title>MV Base</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <canvas id="stage"></canvas>
-  <div id="ui">
-    <button id="playBtn">Play / Pause</button>
-    <span id="timeDisplay">0.00s</span>
+  <canvas id="canvas"></canvas>
+
+  <div id="controls">
+    <button id="playBtn">재생 / 일시정지</button>
+    <span id="timer">0.00</span>
   </div>
-  <!-- 음원 파일 생기면 src 경로만 연결 -->
-  <audio id="bgm" src=""></audio>
+
+  <!-- 나중에 음원 파일 경로만 넣으면 됨 -->
+  <audio id="audio" src="Rush!.wav"></audio>
+
   <script src="main.js"></script>
 </body>
 </html>
